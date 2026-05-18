@@ -1,8 +1,8 @@
 # shear-strain-tracker
 A strain tracker for shear-testing (of metallic materials).
 
-# NOTE:
-# The general/manual CLI below is kept from the original tracker version,
-# but the active command-line interface is the batch shear-strain CLI later
-# in this file. When the script is run directly, the final main() function
-# at the bottom is the one that executes. 
+ NOTE:
+ The general/manual CLI below is kept from the original tracker version,
+ but the active command-line interface is the batch shear-strain CLI later
+ in this file. When the script is run directly, the final main() function
+ at the bottom is the one that executes. 
